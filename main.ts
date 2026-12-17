@@ -1,3 +1,4 @@
+// Top-10 word frequency: 5-bit packed keys built during one byte scan, SoA open-addressing table, partial top-10.
 const fs=require('fs'),I=Math.imul;
 function S(p,n,C){const b=new Uint8Array(p.buffer,p.byteOffset,n+8);
 let cap=C||1024;while(!C&&cap<n/8&&cap<131072)cap<<=1;
